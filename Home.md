@@ -1,3 +1,5 @@
+
+
 Welcome to the Certifications wiki!
 
 Find the below certifications
@@ -17,4 +19,6 @@ Find the below certifications
 7) [TrifactaKnightBadge.pdf](https://github.com/bmadugula83/Certifications/files/8644608/TrifactaKnightBadge.pdf)
 
 8) [TrifactaWranglerBadge.pdf](https://github.com/bmadugula83/Certifications/files/8644609/TrifactaWranglerBadge.pdf)
+
+9) [DataScientist_Associate_Microsoft.pdf](https://github.com/bmadugula83/Certifications/files/8646614/DataScientist_Associate_Microsoft.pdf)
 
